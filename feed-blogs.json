@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-09T20:23:57.616Z",
+  "generatedAt": "2026-12-10T22:16:02.606Z",
   "lookbackHours": 72,
   "blogs": [],
   "stats": {
     "blogPosts": 0
-  }
+  },
+  "errors": [
+    "Blog: Failed to fetch index for 产品沉思录: HTTP 403"
+  ]
 }
