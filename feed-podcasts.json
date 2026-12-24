@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-23T13:29:10.955Z",
+  "generatedAt": "2026-12-24T13:35:31.062Z",
   "lookbackHours": 72,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
   },
   "errors": [
-    "YouTube: Failed to fetch videos for Unsupervised Learning: HTTP 429"
+    "YouTube: Failed to fetch videos for No Priors: HTTP 429",
+    "YouTube: Failed to fetch videos for Unsupervised Learning: HTTP 429",
+    "YouTube: Failed to fetch videos for Data Driven NYC: HTTP 429",
+    "YouTube: Failed to fetch videos for AI & I by Every: HTTP 429"
   ]
 }
